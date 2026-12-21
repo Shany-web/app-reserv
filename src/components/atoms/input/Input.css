@@ -1,0 +1,25 @@
+.input {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input--default {
+  width: 100%;
+}
+
+.input--newsletter {
+  width: 200px;
+  border: 1px,gray solid;
+  color:#ccc;
+  background-color: black;
+  
+}
+
+.input--search {
+  width: 300px;
+  border-radius: 8px;
+}

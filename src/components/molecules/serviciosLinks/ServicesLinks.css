@@ -1,0 +1,24 @@
+.services-links ul {
+  list-style-type: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.services-links a:hover {
+  color: rgb(226, 126, 142);
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+.services-links a {
+  display: inline-block;
+  padding-left: 15px;
+  text-decoration: none;
+  color: white;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    transform 0.2s ease;
+}

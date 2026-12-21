@@ -1,5 +1,6 @@
 import { HeaderItem } from "../../molecules/headerItem/HeaderItem";
 import { SocialLinks } from "../../molecules/socialLinks/SocialLink";
+import NavigationLinks from "../../molecules/navigationLinks/NavigationLinks";
 
 import "./Header.css";
 
@@ -15,16 +16,17 @@ const Header = () => {
       <div className="header-container container">
         <div className="icon-text">
           <div className="icon-location">
-            <HeaderItem
-              iconName="location"
-              text="Proudly Serving Clients Across the USA"
-            />
+            <div className="header-serving">
+              <NavigationLinks variant="mobile" />
+              <HeaderItem
+                iconName="location"
+                text="Proudly Serving Clients Across the USA"
+              />
+            </div>
             <HeaderItem iconName="heart" text="Clean. Safe. Beautiful." />
           </div>
         </div>
-        <ul>
-          <SocialLinks links={redes} />
-        </ul>
+        <SocialLinks links={redes} />
       </div>
     </div>
   );

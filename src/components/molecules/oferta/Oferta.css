@@ -1,4 +1,4 @@
-.logo {
+.logo-oferta {
   display: flex;
   gap: 25px;
 }
@@ -20,7 +20,7 @@
   font-size: 30px;
 }
 
-.logo img {
+.logo-oferta img {
   width: 20%;
   height: 10vh;
   margin-right: 30px;

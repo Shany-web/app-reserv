@@ -1,4 +1,4 @@
-import { CiLocationOn, CiHeart } from "react-icons/ci";
+import { CiLocationOn, CiHeart, CiMail,CiMobile1,CiClock1} from "react-icons/ci";
 import { FaBottleDroplet } from "react-icons/fa6";
 import {
   FaInstagram,
@@ -19,6 +19,7 @@ import { RiDoubleQuotesL } from "react-icons/ri";
 const icons = {
   location: CiLocationOn,
   heart: CiHeart,
+  mail:CiMail,
   instagram: FaInstagram,
   facebook: FaFacebook,
   tiktok: FaTiktok,
@@ -36,7 +37,8 @@ const icons = {
   experience: LuBadgeCheck,
   star: FaStar,
   quote: RiDoubleQuotesL,
-  phone: FaPhoneAlt,
+  phone: CiMobile1,
+  horario:CiClock1
 };
 
 export const Icon = ({

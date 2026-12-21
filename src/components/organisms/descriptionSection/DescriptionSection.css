@@ -6,7 +6,7 @@
 
 .description {
   padding: 15px 0px;
-  background-size:cover;
+  background-size: cover;
   background-position: center 85%;
   background-repeat: no-repeat;
 }
@@ -40,4 +40,24 @@
   display: flex;
   gap: 15px;
   margin-bottom: 10px;
+}
+
+/* Variante simple para la página Services */
+
+.description--simple .desc-section {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.description--simple h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+.description--simple p {
+  margin: 5px 0 0;
+  font-size: 16px;
 }
