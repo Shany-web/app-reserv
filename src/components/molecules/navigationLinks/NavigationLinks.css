@@ -1,0 +1,92 @@
+.navigation-links ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+}
+
+.navigation-links a {
+  display: inline-block;
+  text-decoration: none;
+  color: black;
+  transition:
+    color 0.2s,
+    transform 0.2s ease;
+}
+
+.navigation-links--row ul {
+  display: flex;
+  flex-direction: row;
+}
+
+.navigation-links--column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.navigation-links--column a {
+  text-transform: lowercase;
+  color: white;
+}
+
+.navigation-links--column a::first-letter {
+  text-transform: uppercase;
+}
+
+.navigation-links a:hover {
+  color: rgb(226, 126, 142);
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+/* Botón hamburguesa */
+.navigation-links__toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.navigation-links--mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* Ocultamos la navegación horizontal */
+  .navigation-links--row {
+    display: none;
+  }
+
+  /* Mostramos la navegación móvil */
+  .navigation-links--mobile {
+    display: block;
+    position: relative;
+  }
+
+  .navigation-links--mobile .navigation-links__toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  .navigation-links--mobile ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    flex-direction: column;
+    gap: 10px;
+    width: 100px;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 8px 8px rgb(226, 126, 143);
+  }
+
+  .navigation-links--mobile ul.active {
+    display: flex;
+  }
+}

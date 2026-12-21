@@ -11,7 +11,7 @@ const Oferta = () => {
       className="oferta container"
       style={{ backgroundImage: `url(${oferta})` }}
     >
-      <div className="logo ">
+      <div className="logo-oferta ">
         <img src={logoferta} alt="" />
         <div>
           <h3>New Client Offer</h3>

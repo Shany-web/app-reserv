@@ -2,15 +2,27 @@
   display: flex;
   align-items: center;
   gap: 4px;
+  padding: 0;
+  margin: 0;
 }
 
 .header-item-icon {
   margin-top: 10px;
 }
 
-.item-secondary{
-   display: flex;
-   color: white;
+.item-secondary .header-item-icon {
+  color: rgb(226, 126, 142);
 }
 
+.item-secondary {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-secondary li{
+  margin-top: -10px;
+}
 

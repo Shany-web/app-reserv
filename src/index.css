@@ -3,17 +3,6 @@
   box-sizing: border-box;
 }
 
-.desc-service {
-  text-align: center;
-  padding: 15px 0px;
-}
-
-.desc-service :first-child {
-  color: #d9567e;
-  font-size: 12px;
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-}
-
 .gallery-btn {
   justify-self: center;
   margin: 15px 0px;
@@ -29,4 +18,10 @@
   color: #d9567e;
   font-size: 12px;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.navbar-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }

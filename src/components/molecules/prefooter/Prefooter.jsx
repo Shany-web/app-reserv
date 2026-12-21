@@ -7,7 +7,7 @@ import { Icon } from "../../atoms/icons/Icon";
 
 const Prefooter = () => {
   return (
-    <div className="prefoot container">
+    <div className="prefoot ">
       <img src={estilo5} alt="" />
       <div className="desc">
         <h3>Ready to Treat Yourself?</h3>
