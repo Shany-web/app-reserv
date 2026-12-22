@@ -1,0 +1,21 @@
+.gallery-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+
+
+@media (max-width: 992px) {
+  .gallery-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-list {
+    grid-template-columns: 1fr;
+  }
+}

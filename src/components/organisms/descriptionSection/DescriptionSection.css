@@ -65,3 +65,21 @@
 .description--simple {
   margin-bottom: -20px;
 }
+
+/* Variante gallery */
+
+.description--gallery .desc-section {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.description {
+  padding: 15px 0px;
+  background-size: cover;
+  background-position: center 0%;
+}
+

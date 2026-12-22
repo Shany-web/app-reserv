@@ -7,7 +7,7 @@ import "./About.css";
 
 const About = () => {
   return (
-    <div className="about">
+    <div className="about" >
       <div className="img-about container">
         <img src={salon} alt="" />
         <div className="aboutUs">
@@ -41,7 +41,7 @@ const About = () => {
               </div>
             </div>
           </div>
-          <Button variant="primary">
+          <Button variant="primary" className="btn-about">
             LEARN MORE ABOUT US <FaArrowRight />{" "}
           </Button>
         </div>

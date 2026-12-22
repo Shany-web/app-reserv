@@ -7,7 +7,7 @@ const NavigationLinks = (props) => {
   const links = [
     { name: "HOME", href: "/" },
     { name: "SERVICES", href: "/services" },
-    { name: "GALLERY", href: "#" },
+    { name: "GALLERY", href: "/gallery" },
     { name: "PRICING", href: "#" },
     { name: "ABOUT US", href: "/about" },
     { name: "REVIEWS", href: "#" },
