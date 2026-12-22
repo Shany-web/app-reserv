@@ -68,7 +68,9 @@ export const ServicesSection = () => {
   return (
     <section className="services-section container">
       {services.map((service) => (
-        <Card key={service.id} {...service} />
+        <Card key={service.id}
+          {...service}
+        />
       ))}
     </section>
   );

@@ -1,0 +1,77 @@
+.faq-section {
+  padding: 15px 0px 15px;
+  margin-top: -20px;
+  background-color: #f6e4e7;
+}
+
+/* Título y subtítulo */
+.faq-section__header {
+  margin-bottom: 15px;
+}
+
+.faq-section__header h2 {
+  font-size: 25px;
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.faq-section__header p {
+  font-size: 14px;
+  margin: 0;
+  color: #666;
+}
+
+/* Lista de preguntas */
+.faq-section__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 30px;
+  border-bottom: #e5d5d8 2px solid;
+}
+
+/* Cada pregunta */
+.faq-section__item {
+  border: 2px solid #e5d5d8;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fffafa;
+}
+
+/* Botón de pregunta */
+.faq-section__question {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 15px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Signo + y - */
+.faq-section__icon {
+  font-size: 20px;
+  color: #a77b83;
+}
+
+/* Respuesta cerrada */
+.faq-section__answer {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding: 0 15px;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Respuesta abierta */
+.faq-section__answer--open {
+  max-height: 120px;
+  opacity: 1;
+  padding: 0 15px 12px;
+}

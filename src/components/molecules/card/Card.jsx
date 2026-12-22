@@ -8,6 +8,7 @@ export const Card = ({
   iconName = "",
   title = "",
   description = "",
+  price = "",
   link = "#",
   variant = "default",
 }) => {
@@ -26,13 +27,17 @@ export const Card = ({
 
         <Title size="sm">{description}</Title>
 
+        {variant === "service" && (
+          <p className="service-card__price">{price}</p>
+        )}
+
         {variant === "default" && (
           <a className="service-card__link" href={link}>
             LEARN MORE
           </a>
         )}
 
-        {variant === "service" && <Button variant="primary">SHOP NOW</Button>}
+        {variant === "service" && <Button variant="primary">BOOK NOW</Button>}
       </div>
     </article>
   );
