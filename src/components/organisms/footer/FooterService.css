@@ -1,0 +1,31 @@
+.footer-service {
+  text-align: center;
+  background-color: #f6e4e7;
+}
+
+.contact-service {
+  list-style: none;
+  display: flex;
+  margin-left: 150px;
+  padding-top: 8px;
+}
+
+.contact-service li {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.contact-service li:not(:last-child) {
+  border-right: 1px solid;
+}
+
+.footer-copyright {
+  text-align: center;
+  padding: 8px;
+  color: black;
+  font-size: 13px;
+}
+
+.footer-copyright p {
+  margin: 0;
+}

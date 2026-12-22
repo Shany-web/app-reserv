@@ -9,3 +9,12 @@
   align-items: center;
   color: inherit;
 }
+
+/* Variante para el Footer */
+.social-links--service{
+  justify-content: center;
+  gap: 12px;
+  padding-top: 8px;
+  color: #a77b83;
+
+}

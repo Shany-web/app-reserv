@@ -1,14 +1,10 @@
 import { HeaderItem } from "../../molecules/headerItem/HeaderItem";
 import { SocialLinks } from "../../molecules/socialLinks/SocialLink";
 import NavigationLinks from "../../molecules/navigationLinks/NavigationLinks";
+import { redes } from "../../../data/socialLinks";
 
 import "./Header.css";
 
-const redes = [
-  { name: "instagram", url: "https://instagram.com", label: "Instagram" },
-  { name: "facebook", url: "https://facebook.com", label: "Facebook" },
-  { name: "tiktok", url: "https://tiktok.com", label: "TikTok" },
-];
 
 const Header = () => {
   return (

@@ -1,9 +1,9 @@
 import { Icon } from "../../atoms/icons/Icon";
 import "./SocialLink.css";
 
-export const SocialLinks = ({ links = [] }) => {
+export const SocialLinks = ({ links = [],variant="default"}) => {
   return (
-    <div className="social-links">
+    <div className={`social-links social-links--${variant}`}>
       {links.map(({ name, url, label }) => (
         <a
           key={name}
