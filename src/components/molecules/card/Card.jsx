@@ -10,6 +10,7 @@ export const Card = ({
   description = "",
   price = "",
   link = "#",
+  category = "",
   variant = "default",
 }) => {
   return (
@@ -24,7 +25,6 @@ export const Card = ({
 
       <div className="service-card__body">
         <h3 className="service-card__title">{title}</h3>
-
         <Title size="sm">{description}</Title>
 
         {variant === "service" && (
@@ -38,6 +38,11 @@ export const Card = ({
         )}
 
         {variant === "service" && <Button variant="primary">BOOK NOW</Button>}
+        {variant === "gallery" && (
+          <div className="service-card__body">
+            <span className="service-card__category">{category}</span>
+          </div>
+        )}
       </div>
     </article>
   );

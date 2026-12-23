@@ -6,18 +6,41 @@ import back from "../../../assets/back.png";
 import "./DescriptionSection.css";
 
 const DescriptionSection = ({ variant = "default" }) => {
-  return (
-    <div
-      className={`description description--${variant}`}
-      style={{ backgroundImage: `url(${back})` }}
-    >
-      <div className="desc-section container">
-        {variant === "simple" ? (
+  const renderContent = () => {
+    switch (variant) {
+      case "simple":
+        return (
           <>
             <h1>Our Services</h1>
             <p>Beauty begins at your fingertips</p>
           </>
-        ) : (
+        );
+
+      case "gallery":
+        return (
+          <>
+            <h1>Your Next Nail Inspiration</h1>
+            <p>Explore our gallery and find your perfect style</p>
+          </>
+        );
+
+      case "about":
+        return (
+          <>
+            <h1>About Us</h1>
+            <p>Discover the beauty behind Polish & Glow</p>
+          </>
+        );
+
+      case "contact":
+        return (
+          <>
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you</p>
+          </>
+        );
+      default:
+        return (
           <>
             <p className="p1">BEAUTY AT YOUR FINGERS</p>
 
@@ -41,14 +64,20 @@ const DescriptionSection = ({ variant = "default" }) => {
 
             <div className="icono">
               <HeaderItem iconName="sanitized" text="Sanitized Tools." />
-
               <HeaderItem iconName="premium" text="Premium Products." />
-
               <HeaderItem iconName="heart" text="Skilled Technicians." />
             </div>
           </>
-        )}
-      </div>
+        );
+    }
+  };
+
+  return (
+    <div
+      className={`description description--${variant}`}
+      style={{ backgroundImage: `url(${back})` }}
+    >
+      <div className="desc-section container">{renderContent()}</div>
     </div>
   );
 };

@@ -1,8 +1,8 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Homepage from "./pages/home/HomePage";
-import Services from "./pages/services/Services";
+import Homepage from "./pages/HomePage";
+import Services from "./pages/Services";
+import Gallery from "./pages/gallery/Gallery";
 
 function App() {
   return (
@@ -10,6 +10,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/gallery" element={<Gallery />} />
       </Routes>
     </BrowserRouter>
   );

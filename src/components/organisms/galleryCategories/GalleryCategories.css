@@ -1,0 +1,43 @@
+.gallery-categories {
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.gallery-categories__list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gallery-categories__button:hover,
+.gallery-categories__button.active {
+  background: #d9567e;
+  color: white;
+}
+
+.gallery-categories__button {
+  padding: 10px 22px;
+  border: 1px solid #d9567e;
+  border-radius: 25px;
+  background: white;
+  color: #d9567e;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.gallery-categories__button:hover {
+  background: #d9567e;
+  color: white;
+  box-shadow: 0 3px 8px rgba(217, 86, 126, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Botón seleccionado */
+.gallery-categories__button.active {
+  background: #d9567e;
+  color: white;
+  box-shadow: 0 3px 8px rgba(217, 86, 126, 0.3);
+}

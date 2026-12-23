@@ -29,3 +29,101 @@
 .footer-copyright p {
   margin: 0;
 }
+
+/* Variante gallery-footer */
+.footer-service--gallery-footer {
+  text-align: left;
+  background-color: #f6e4e7;
+}
+
+/* Sección superior */
+.footer-service--gallery-footer .footer-service__cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.footer-service--gallery-footer .footer-service__cta h3 {
+  font-size: 15px;
+  margin: 0 0 3px;
+}
+
+.footer-service--gallery-footer .footer-service__cta p {
+  font-size: 15px;
+  margin: 0;
+}
+/* Información y redes */
+.footer-service--gallery-footer .footer-service__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0 8px;
+}
+
+.footer-service--gallery-footer .footer-service__info h2 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.footer-service--gallery-footer .contact-service {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0 -15px;
+  font-size: 16px;
+}
+
+.footer-service--gallery-footer .footer-copyright {
+  text-align: left;
+  font-size: 9px;
+  padding: 5px 0 0;
+}
+
+.footer-service--gallery-footer .footer-copyright p {
+  font-size: 12px;
+  padding-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .footer-service--gallery-footer {
+    padding: 20px;
+  }
+
+  .footer-service--gallery-footer .footer-service__content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .footer-service--gallery-footer .footer-service__cta {
+    gap: 15px;
+  }
+
+  .footer-service--gallery-footer .contact-service {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-service--gallery-footer {
+    padding: 20px;
+    border-radius: 0 0 35px 35px;
+  }
+
+  .footer-service--gallery-footer .footer-service__content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .footer-service--gallery-footer .footer-service__cta {
+    gap: 15px;
+  }
+
+  .footer-service--gallery-footer .contact-service {
+    flex-direction: column;
+  }
+}
